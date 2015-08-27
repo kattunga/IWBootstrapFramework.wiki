@@ -12,7 +12,8 @@ For this we will use HTML5, css3 and bootstrap.
 
 ### TODO
 
-1. menu component
-2. Async changes and events of IWBSTabControl
-3. Designtime renderer for IWBSButton the show selected glyphicon
+1. Bootstrap Modals
+2. Bootstrap menu component
+3. Async changes and events of IWBSTabControl
+4. Designtime renderer for IWBSButton the show selected glyphicon
 
