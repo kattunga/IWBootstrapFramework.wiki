@@ -10,7 +10,7 @@ For this we will use HTML5, css3 and bootstrap.
 - Javascript functions should not be embedded in the produced code, it should be write in separated js file and included in header so we can take advantage of browser cache.
 - We will not use fallback javascript functions to support older browsers, it's not the intention of this framework to support non HTML5 browsers. For older browser we can use an external library like [WebShim](https://afarkas.github.io/webshim/demos/).
 
-### TODO
+### TODO by priority order
 
 1. Bootstrap Modals
 2. Bootstrap menu component
