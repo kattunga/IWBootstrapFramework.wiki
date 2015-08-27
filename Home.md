@@ -2,7 +2,7 @@
 
 This framework was created with the idea of create responsive projects for mobile and desktop.
 
-For this we will use HTML5, css3 and bootstrap.
+To achieve this we will use HTML5, css3 and bootstrap.
 
 ### Project guidelines:
 
