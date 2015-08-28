@@ -1,0 +1,16 @@
+## Create components at runtime
+
+TIWBSRegion implements a new method to refresh the content of the region via ajax.<br>
+This let you create any kind of component at runtime.
+
+For example you can design a complete TIWFrame and you can add to current form at runtime with following code:
+
+    procedure TIWForm2.IWBSButton26AsyncClick(Sender: TObject; EventParams: TStringList);
+    var
+      cmp: TIWFrame1;
+    begin
+      cmp := TIWFrame1.Create(Self);
+      cmp.Name := IWBSGetUniqueComponentName(Self,'frame');
+      cmp.Parent := IWBSRegion17;
+      IWBSRegion17.AsyncRenderContent;
+    end;
