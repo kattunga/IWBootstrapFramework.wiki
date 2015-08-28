@@ -1,7 +1,7 @@
 
 ## Components positioning
 
-The position and size of components in the screen is managed by bootstrap css and HTML flow, it doesn't use the top/left/height/width properties of the component.
+The position and size of components in resulting HTML page is managed by bootstrap css and HTML flow, it doesn't use the top/left/height/width properties of the component.
 
 Top and Left properties are used only to determine the rendering order of the components which will determine the HTML flow.
 
