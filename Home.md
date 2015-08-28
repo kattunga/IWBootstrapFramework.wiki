@@ -1,4 +1,4 @@
-# Welcome to the IWBootstrapFramework wiki!
+## Welcome to the IWBootstrapFramework wiki!
 
 This framework was created with the idea of create responsive projects for mobile and desktop.
 
