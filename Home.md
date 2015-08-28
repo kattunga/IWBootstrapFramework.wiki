@@ -16,5 +16,6 @@ To achieve this we will use HTML5, css3 and bootstrap.
 2. Bootstrap menu component
 3. Async changes and events of IWBSTabControl
 4. Documentation
-5. Designtime renderer for IWBSButton the show selected glyphicon
+5. CGDevTools demo
+6. Designtime renderer for IWBSButton the show selected glyphicon
 
