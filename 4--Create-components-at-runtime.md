@@ -12,5 +12,5 @@ For example you can design a complete TIWFrame and you can add to current form a
       cmp := TIWFrame1.Create(Self);
       cmp.Name := IWBSGetUniqueComponentName(Self,'frame');
       cmp.Parent := IWBSRegion17;
-      IWBSRegion17.AsyncRenderContent;
+      IWBSRegion17.AsyncRenderContent(true);
     end;
