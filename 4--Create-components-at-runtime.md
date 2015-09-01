@@ -28,6 +28,7 @@ It can also be created with out refreshing parent container, in this case it wil
     end;
 
 and also it can remove it self from dom if property
+
     IWBSRegion.AsyncDestroy = True; 
 
 This property is true by default in IWBSModal regions.
