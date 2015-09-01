@@ -14,3 +14,21 @@ For example you can design a complete TIWFrame and you can add to current form a
       cmp.Parent := IWBSRegion17;
       IWBSRegion17.AsyncRenderContent(true);
     end;
+
+It can also be created with out refreshing parent container, in this case it will be rendered after other elements in the container.
+
+    procedure TIWForm2.IWBSButton26AsyncClick(Sender: TObject; EventParams: TStringList);
+    var
+      cmp: TIWFrame1;
+    begin
+      cmp := TIWFrame1.Create(Self);
+      cmp.Name := IWBSGetUniqueComponentName(Self,'frame');
+      cmp.Parent := IWBSRegion17;
+      cmp.IWBSModal1.AsyncRenderComponent(true); // this is first region inside the TIWFrame 
+    end;
+
+and also it can remove it self from dom if property
+    IWBSRegion.AsyncDestroy = True; 
+
+This property is true by default in IWBSModal regions.
+
