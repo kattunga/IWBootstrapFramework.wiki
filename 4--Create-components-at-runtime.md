@@ -33,3 +33,5 @@ and also it can remove it self from dom if property
 
 This property is true by default in IWBSModal regions.
 
+### Limitations
+* OnClick (sync) event doesn't work on dynamically created components.<br> To fix this we need to hack intraweb to write the javascript onclick event in the body, inside element tag instead on head.
