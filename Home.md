@@ -13,10 +13,10 @@ To achieve this we will use HTML5, css3 and bootstrap.
 ### TODO by priority order
 
 1. Bootstrap Modals hook events
+2. UnRegister all CallBacks at async component destroy
 2. DataAware components
 3. Designtime renderer for IWBSButton the show selected glyphicon
 4. Bootstrap menu component
-5. Async changes and events of IWBSTabControl
 6. Documentation
 7. CGDevTools demo
 
