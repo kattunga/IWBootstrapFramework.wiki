@@ -1,4 +1,4 @@
-## Create components at runtime
+## Dinamically create components via ajax
 
 TIWBSRegion implements a new method to refresh the content of the region via ajax.<br>
 This let you create any kind of component at runtime.
