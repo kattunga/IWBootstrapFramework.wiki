@@ -2,7 +2,8 @@
 
 * Alerts
 * Responsive DBGrid compatible with bootstrap<br>
-http://www.jquery-bootgrid.com/
+http://www.jquery-bootgrid.com/ <br>
+http://bootstrap-table.wenzhixin.net.cn/
 
 * DataAware components
 * Designtime renderer for IWBSButton the show selected glyphicon
