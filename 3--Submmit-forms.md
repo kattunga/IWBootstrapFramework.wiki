@@ -1,6 +1,6 @@
 ## Submmit forms
 
-Form tags for submit input values are not automatically created as in regular IW applications.</br>
-If you need a form for submit input values you can use a IWBSInputForm components that inherit from IWBSRegion.</br>
+Form tags for submit input values are not automatically created as in regular IW applications.<br>
+If you need a form for submit input values you can use a IWBSInputForm components that inherit from IWBSRegion.<br>
 In this components you can also configure sizes for label and inputs that you put inside this form at any deep level.<br>
 Take care that HTML doesn’t support nested form tags. So if you try to put a form inside another form no mater the deep level it will raise an exception..
