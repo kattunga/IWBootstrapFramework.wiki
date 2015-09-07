@@ -8,6 +8,7 @@
 * Responsive DBGrid compatible with bootstrap<br>
 http://www.jquery-bootgrid.com <br>
 http://bootstrap-table.wenzhixin.net.cn <br>
-* Bootstrap menu component
+* Bootstrap Menu
+* Bootstrap Navbar
 * Documentation
 * CGDevTools demo
