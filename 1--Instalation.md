@@ -1,12 +1,17 @@
 ## Installation
 
-### in order:
+### do in order:
 
 1. compile IWBootsTrapXE5.dpk
 2. compile and install dclIWBootsTrapXE5.dpk
 
 3. Use TIWBSLayoutMgr in your main form.
 4. Set JavaScriptOptions.RenderjQuery := False; in server controller.
+
+5. Install Glyphicon font in windows to see glyphicons at design time
+ * double click on file demo\bin\wwwroot\iwbs\bootstrap-3.3.5\fonts\glyphicons-halflings-regular.ttf
+ * it will open a preview view of the font
+ * Click on install button
 
 ### If you have CGDevTools you can also install
 
