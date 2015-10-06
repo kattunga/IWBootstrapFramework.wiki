@@ -11,7 +11,6 @@ http://bootstrap-table.wenzhixin.net.cn <br>
 * IWFileUploader
 * Bootstrap Menu (IWMenu)
 * Bootstrap Navbar http://www.w3schools.com/bootstrap/bootstrap_navbar.asp
-* Bootstrap Affix
 * Bootstrap Scrollspy
 * Documentation
 * CGDevTools demo
