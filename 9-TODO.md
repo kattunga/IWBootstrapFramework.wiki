@@ -1,7 +1,5 @@
 ### TODO by priority order
 
-* Bootstrap Static Control http://www.w3schools.com/bootstrap/bootstrap_forms_inputs2.asp
-
 * Possibility of register REST Callbacks for feed components that use rest to load data asynchronously, for example some advanced Grids and ListViews.
 * Check and review published property names
 * Responsive DBGrid compatible with bootstrap<br>
