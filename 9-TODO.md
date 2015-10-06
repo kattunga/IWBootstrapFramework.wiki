@@ -9,8 +9,8 @@ http://www.jquery-bootgrid.com <br>
 http://bootstrap-table.wenzhixin.net.cn <br>
 * IWFile
 * IWFileUploader
-* Bootstrap Menu (IWMenu)
 * Bootstrap Navbar http://www.w3schools.com/bootstrap/bootstrap_navbar.asp
 * Bootstrap Scrollspy
+* IWMenu based in NavBar
 * Documentation
 * CGDevTools demo
