@@ -1,0 +1,30 @@
+== Ignored Properties ==
+
+* Final Position and Size of components are managed by Bootstrap CSS.<br> Also most inline styles are not rendered because they are managed by Bootstrap.<br> Following component properties properties are ignored:
+** Align
+** AlignWithMargins
+** Anchors
+** Bottom
+** FocusColor
+** Font
+** Left
+** Top
+** Width
+** ZIndex
+
+== New component properties ==
+
+=== Common ===
+
+==== Properties ====
+{|
+| Style || TStringList || Let the user add custom inline styles.
+
+|}
+
+=== IWBSRegion ===
+{|
+| Css || string || Let add user classes to the element.
+
+|}
+ 
