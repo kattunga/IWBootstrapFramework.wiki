@@ -1,7 +1,7 @@
 == Ignored Published Properties ==
 
 Position and Size of components are managed by Bootstrap CSS.<br>
-Following component properties properties are ignored:
+Following component published properties are ignored when rendering pages:
 * Align
 * AlignWithMargins
 * Anchors
