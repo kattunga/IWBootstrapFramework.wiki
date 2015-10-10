@@ -7,7 +7,7 @@
 * TIWBSCustomSelectInput: implement save and read multiple selection from field
 * Create CheckboxGroup control inherited from TIWBSCustomSelectInput
 * Interpret control names in new Script property
-* check rendering of standard IWComponents in separated simple demo<br>Check if correctly render:
+* Check rendering of standard IWComponents in separated simple demo<br>Check if correctly render:
  * eventsscript
  * asyncevents
  * visibility
