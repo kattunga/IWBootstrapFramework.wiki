@@ -1,6 +1,6 @@
-### TODO by priority order
+### TODO
 
-#### before 17/10/2015 ####
+#### before 17/10/2015
 
 * Divide new CustomInput in a CustomInput and a inherited dbCustomInput
 * Rework of radiobutton
@@ -15,7 +15,7 @@
 * CGDevTools demo
 
 
-#### november 2015 ####
+#### november 2015
 
 * Possibility of register REST Callbacks for feed components that use rest to load data asynchronously, for example some advanced Grids and ListViews.
 * Check and review published property names
@@ -23,7 +23,7 @@
 http://www.jquery-bootgrid.com <br>
 http://bootstrap-table.wenzhixin.net.cn <br>
 
-#### not scheduled ####
+#### not scheduled
 
 * IWFile
 * IWFileUploader
