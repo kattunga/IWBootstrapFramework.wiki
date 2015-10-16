@@ -2,7 +2,6 @@
 
 #### before 17/10/2015
 
-* TIWBSSelect: implement save and read multiple selection from field
 * Create CheckboxGroup control inherited from TIWBSCustomSelectInput or find a plugin that do the same from a select multiple.
 * Interpret control names in new Script property
 * Check rendering of standard IWComponents in separated simple demo<br>Check if correctly render:
