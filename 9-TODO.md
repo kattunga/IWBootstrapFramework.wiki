@@ -1,6 +1,6 @@
 ### TODO
 
-#### before 17/10/2015
+#### before 24/10/2015
 
 * Create CheckboxGroup control inherited from TIWBSCustomSelectInput or find a plugin that do the same from a select multiple.
 * Interpret control names in new Script property
