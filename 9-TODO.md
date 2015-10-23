@@ -3,13 +3,7 @@
 #### before 24/10/2015
 
 * Interpret control names in new Script property
-* Check rendering of standard IWComponents in separated simple demo<br>Check if correctly render:
- * eventsscript
- * asyncevents
- * visibility
- * async change visibility
 * CGDevTools demo
-
 
 #### november 2015
 
