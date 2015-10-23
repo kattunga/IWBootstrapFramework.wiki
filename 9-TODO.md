@@ -1,9 +1,5 @@
 ### TODO
 
-#### before 24/10/2015
-
-* CGDevTools demo
-
 #### november 2015
 
 * Possibility of register REST Callbacks for feed components that use rest to load data asynchronously, for example some advanced Grids and ListViews.
