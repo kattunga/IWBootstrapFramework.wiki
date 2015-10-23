@@ -2,7 +2,6 @@
 
 #### before 24/10/2015
 
-* Interpret control names in new Script property
 * CGDevTools demo
 
 #### november 2015
