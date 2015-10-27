@@ -2,7 +2,6 @@
 
 #### november 2015
 
-* parameters for script and html in custom control
 * custom ajax calls for customcomponent
 * New TIWBSImage that include TIWBSImageFile functions, and can serve embedded data (no need of cache file).
 * Check and review published property names
