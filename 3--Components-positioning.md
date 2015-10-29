@@ -7,7 +7,7 @@ Top and Left properties are used only to determine the rendering order of the co
 
 There are two global variables that helps you to configure the order rendering rendering:
 
-    unit IWBSCommon;
+    unit IWBSGlobal;
     
     type
       TIWBSRenderingSortMethod = (bsrmSortYX, bsrmSortXY);
