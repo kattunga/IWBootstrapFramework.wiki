@@ -11,5 +11,4 @@
 * IWFileUploader
 * Bootstrap Scrollspy
 * IWMenu based in NavBar
-* Bootstrap Input Sizing .input-lg and .input-sm. http://www.w3schools.com/bootstrap/bootstrap_forms_sizing.asp
 * Documentation
