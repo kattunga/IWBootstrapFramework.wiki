@@ -1,1 +1,14 @@
-*
+Application deployed with this framework require:
+
+* bootstrap framework 3 (http://getbootstrap.com)
+* JQuery version 1.9.0 or higher (https://jquery.com)
+
+And optionally but very recomended:
+
+* Bootstrap Dynamic Tabs (https://github.com/kattunga/Bootstrap-Dynamic-Tabs)
+* Webshim (https://afarkas.github.io/webshim/demos)
+
+When you deploy your application, you can copy all those files from demo/bin/wwwroot directory to the destination machine.
+
+If you don't want to deploy any file, you can configure IWBootstrap to link all those libraries from public cdns. Take a look at demo/IWBSDemo/ServerController.pas
+
