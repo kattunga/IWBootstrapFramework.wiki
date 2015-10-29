@@ -12,7 +12,7 @@ For example you can design a complete TIWFrame and you can add to current form a
       cmp := TIWFrame1.Create(Self);
       cmp.Name := IWBSGetUniqueComponentName(Self,'frame');
       cmp.Parent := IWBSRegion17;
-      IWBSRegion17.AsyncRenderContent(true);
+      IWBSRegion17.AsyncRenderComponent;
     end;
 
 It can also be created with out refreshing parent container, in this case it will be rendered after other elements in the container.
@@ -24,14 +24,13 @@ It can also be created with out refreshing parent container, in this case it wil
       cmp := TIWFrame1.Create(Self);
       cmp.Name := IWBSGetUniqueComponentName(Self,'frame');
       cmp.Parent := IWBSRegion17;
-      cmp.IWBSModal1.AsyncRenderComponent(true); // this is first region inside the TIWFrame 
+      cmp.IWBSModal1.AsyncRenderComponent; // this is first region inside the TIWFrame 
     end;
 
-and also it can remove it self from dom if property
+you also remove it from dom with procedure
 
-    IWBSRegion.AsyncDestroy = True; 
+    IWBSRegion.AsyncRemoveComponent; 
 
-This property is true by default in IWBSModal regions.
+IWBSModal region has also a property to auto destroy and remove component from DOM when you close it:
 
-### Limitations
-* OnClick (submit) event doesn't work on dynamically created components.<br> To fix this we need to hack intraweb to write the javascript onclick event in the body, inside element tag instead on head.
+    IWBSModal.DestroyOnHide := True;
