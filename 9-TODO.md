@@ -7,8 +7,6 @@
 
 #### not scheduled
 
-* IWFile
-* IWFileUploader
 * Bootstrap Scrollspy
 * IWMenu based in NavBar
 * Documentation
