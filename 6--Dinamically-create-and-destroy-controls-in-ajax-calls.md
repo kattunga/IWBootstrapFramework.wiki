@@ -13,6 +13,8 @@ For example you can design a complete TIWFrame and you can add to current form a
       cmp.Parent := IWBSRegion17;
     end;
 
+## Force component refresh
+
 If for any reason you need to refresh a control in ajax call, you can manually do with the AsyncRefreshControl procedure. 
 
 For example, if you are creating several components at one time you will get better performance if you force an AsyncRefreshControl on the parent region of that components so they will be rendered all in a single step.
