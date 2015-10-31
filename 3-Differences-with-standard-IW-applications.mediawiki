@@ -1,27 +1,10 @@
 == Ignored Published Properties ==
 
-Position and Size of components are managed by Bootstrap CSS.<br>
-Following component published properties are ignored when rendering pages:
+Position and Size of controls are managed by Bootstrap CSS.<br>
+Following control published properties are only for desing purpose and they are ignored when rendering pages:
 * Align
 * AlignWithMargins
 * Anchors
 * Left
 * Top
 * Width
-
-== New component properties ==
-
-=== Common ===
-
-==== Properties ====
-{|
-| Style || TStringList || Let the user add custom inline styles.
-
-|}
-
-=== IWBSRegion ===
-{|
-| Css || string || Let add user classes to the element.
-
-|}
- 
