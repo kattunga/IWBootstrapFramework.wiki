@@ -1,4 +1,4 @@
-== Ignored Published Properties ==
+== Size and positioning ==
 
 Position and Size of controls are managed by Bootstrap CSS.<br>
 Following control published properties are only for desing purpose and they are ignored when rendering pages:
