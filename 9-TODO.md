@@ -1,12 +1,7 @@
 ### TODO
 
-#### November 2015
-
+* Documentation
 * Collapse and accordion
 * Check and review published property names
-
-#### not scheduled
-
 * Bootstrap Scrollspy
 * IWMenu based in NavBar
-* Documentation
