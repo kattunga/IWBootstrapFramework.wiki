@@ -1,5 +1,5 @@
-Third party plugins are very easy to include. There are several examples in main demo.
-Here are some recommended plugins that can be successfully integrated with IWBF
+Third party plugins are very easy to include in your project. There are several examples in main demo application.<br>
+Here are some recommended plugins that can be successfully integrated with IWBF.
 
 ### Recommended Plugins
 
