@@ -7,14 +7,14 @@ Here are some recommended plugins that can be successfully integrated with IWBF.
 
 The Bootstrap Filestyle is a plugin for jquery-based component library could Twitter Bootstrap, used to style the file fields of the forms.
 
-http://markusslima.github.io/bootstrap-filestyle
+https://github.com/markusslima/bootstrap-filestyle
 
 #### Select2
 
 Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options. 
 
-https://select2.github.io
-https://fk.github.io/select2-bootstrap-css/
+https://github.com/select2/select2
+https://github.com/t0m/select2-bootstrap-css/tree/bootstrap3
 
 #### JQgrid
 
@@ -22,3 +22,8 @@ jqGrid is an Ajax-enabled JavaScript control that provides solutions for represe
 
 https://github.com/tonytomov/jqGrid
 
+#### Bootstrap File Input
+
+An enhanced HTML 5 file input for Bootstrap 3.x with file preview for various files, offers multiple selection, and more. The plugin allows you a simple way to setup an advanced file picker/upload control built to work specially with Bootstrap CSS3 styles. It enhances the file input functionality further, by offering support to preview a wide variety of files i.e. images, text, html, video, audio, flash, and objects. In addition, it includes AJAX based uploads, dragging & dropping files, viewing upload progress, and selectively previewing, adding, or deleting files. 
+
+https://github.com/kartik-v/bootstrap-fileinput
