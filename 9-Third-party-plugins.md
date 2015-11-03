@@ -16,6 +16,12 @@ jqGrid is an Ajax-enabled JavaScript control that provides solutions for represe
 
 https://github.com/tonytomov/jqGrid
 
+#### Bootstrap Table
+
+An extended Bootstrap table with radio, checkbox, sort, pagination, extensions and other added features.
+
+https://github.com/wenzhixin/bootstrap-table/
+
 #### Bootstrap Filestyle
 
 The Bootstrap Filestyle is a plugin for jquery-based component library could Twitter Bootstrap, used to style the file fields of the forms.
