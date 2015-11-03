@@ -1,3 +1,6 @@
+Third party plugins are very easy to include. There are several examples in main demo.
+Here are some recommended plugins that can be successfully integrated with IWBF
+
 ### Recommended Plugins
 
 #### Bootstrap Filestyle
