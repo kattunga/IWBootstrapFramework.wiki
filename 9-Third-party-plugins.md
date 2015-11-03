@@ -20,6 +20,7 @@ https://github.com/silviomoreto/bootstrap-select
 Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options. 
 
 https://github.com/select2/select2
+
 https://github.com/t0m/select2-bootstrap-css/tree/bootstrap3
 
 #### JQgrid
