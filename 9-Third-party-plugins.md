@@ -3,6 +3,18 @@ Here are some recommended plugins that can be successfully integrated with IWBF.
 
 ### Recommended Plugins
 
+#### Bootstrap Dynamic Tabs (Included)
+
+Automatically makes Bootstrap nav-tabs and nav pils responsive.
+
+https://github.com/kattunga/Bootstrap-Dynamic-Tabs
+
+#### Bootstrap Select
+
+A custom select / multiselect for Bootstrap using button dropdown, designed to behave like regular Bootstrap selects.
+
+https://github.com/silviomoreto/bootstrap-select
+
 #### Select2
 
 Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options. 
