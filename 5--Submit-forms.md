@@ -1,4 +1,4 @@
-## Submmit forms
+## Submit forms
 
 Form tags for submit input values are not automatically created as in regular IW applications.<br>
 You need input forms only when you need to submit values, for example when you use TIWButton.OnClick event or if you want to use a Bootstrap horizontal or vertical form layout<br>
