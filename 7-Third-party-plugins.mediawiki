@@ -9,7 +9,7 @@ We are going to explain the use of one of them step by step.
 ===== Put a TIWBSText control on your form. =====
 We will use this control because it is the more adequate for a table.<br>
 We need to chose the control that better adapt to the plugin.<br>
-For example for the Select2 plugin we will use a TIWBSSelect.
+For example for the Select2 plugin we will use a TIWBSSelect.<br>
 We will name this control '''DbTable''' since this point.
 
 ===== Set property TagType. =====
