@@ -26,8 +26,8 @@ This simple line will convert the <nowiki><table></nowiki> tag in a complete res
 The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> param will be replaced with the options we want to set to the Boostrap Table plugin.
 
 ===== Configure the plugin and set the options param =====
-We can do this in the create event of the Form or in any other place you want.
-The <tt>{%options%}</tt> param is a json string with all the options we want to set.
+We can do this in the create event of the Form or in any other place you want.<br>
+The <tt>{%options%}</tt> param is a json string with all the options we want to set.<br>
 Look at http://bootstrap-table.wenzhixin.net.cn/documentation/ to see available options. 
 <pre>
 procedure TFBootstrapTable.IWFormModuleBaseCreate(Sender: TObject);
