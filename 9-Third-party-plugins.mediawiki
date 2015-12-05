@@ -23,7 +23,8 @@ When the Boostrap Table plugin is applied, the content of the <nowiki><table></n
 The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> will be replaced with the options we want to set to the Boostrap Table plugin.
  $('#{%htmlname%}').bootstrapTable({%options%});
 
-===== In delphi code configure the plugin and set the options param =====
+===== Configure the plugin and set the options param =====
+We can do this in the create event of the for or in any other place you want.
 Look at http://bootstrap-table.wenzhixin.net.cn/documentation/ to see available options. 
 <pre>
 procedure TFBootstrapTable.IWFormModuleBaseCreate(Sender: TObject);
