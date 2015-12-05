@@ -1,7 +1,30 @@
-Third party plugins are very easy to include in your project. There are several examples in main demo application.<br>
-Here are some recommended plugins that can be successfully integrated with IWBF.
+### Example of use
+
+Third party plugins are very easy to include in your project.<br>
+There are several examples in main demo application.<br>
+We are going to explain the use of one of them step by step.
+
+#### How to use the Boostrap Table plugin in your proyect.
+
+1. Put a TIWBSText control on your form.<br>
+We will use this control because it is the more adequate for a table.
+We need to chose the control that better adapt to the plugin.<br>
+For example for the Select2 plugin we will use a TIWBSSelect.
+
+2. Set property TagType.<br>
+`TagType := 'table';`<br>
+We need to render a <table> tag to apply the Boostrap Table
+
+3. Set property ScriptInsideTag.<br>
+`ScriptInsideTag := False;`<br>
+When the Boostrap Table is applied the content of the <table> tag is replaced so we need to put our sripts outside the tag.
+
+4. Set property Script.<br>
+`$('#{%htmlname%}').bootstrapTable({%options%}); `
+
 
 ### Recommended Plugins
+Here are some recommended plugins that can be successfully integrated with IWBF.
 
 #### Bootstrap Dynamic Tabs (Included)
 
