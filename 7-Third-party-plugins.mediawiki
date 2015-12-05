@@ -146,6 +146,10 @@ begin
 end;
 </pre>
 
+===== That's all =====
+Most code in this example could be written in function in an external unit so you can include them in your projects, but as I say before that it is out of scope of this framework.
+You are invited to create your own projects to automatically wrap third party plugins for IWBSFramework
+
 === Recommended Plugins ===
 Here are some recommended plugins that can be successfully integrated with IWBF.
 
