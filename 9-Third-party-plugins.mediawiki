@@ -27,6 +27,7 @@ The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered i
 
 ===== Configure the plugin and set the options param =====
 We can do this in the create event of the Form or in any other place you want.
+The <tt>{%options%}</tt> param is a json string with all the options we want to set.
 Look at http://bootstrap-table.wenzhixin.net.cn/documentation/ to see available options. 
 <pre>
 procedure TFBootstrapTable.IWFormModuleBaseCreate(Sender: TObject);
@@ -67,6 +68,8 @@ begin
   end;
 end;
 </pre>
+You can use your own functions to create the json for the options value.<br>
+Personally I like to work with JsonDataObject library.
 
 ===== Add a CustomRestEvent in property CustomRestEvents =====
 If you look at the previous code, you will see a <tt>{%dataurl%}</tt> param, we need to replace this param with an url where the table will request data on demand.<br>We will create a CustomRestEvent that will do this work.<br>If we set the eventname as the param name, the param will be automatically replaced with the url of the event when the page is rendered.
@@ -117,6 +120,8 @@ begin
     ClientDataSet1.EnableControls;
   end;
 </pre>  
+Again, the above is only an example, you can use your own functions to create the json for the result.<br>
+I also recommend to create a set of functions to create in your own projects, but that is out of the scope of this library.
 
 === Recommended Plugins ===
 Here are some recommended plugins that can be successfully integrated with IWBF.
