@@ -10,18 +10,20 @@ We are going to explain the use of one of them step by step.
 We will use this control because it is the more adequate for a table.<br>
 We need to chose the control that better adapt to the plugin.<br>
 For example for the Select2 plugin we will use a TIWBSSelect.
+We will name this control '''DbTable''' since this point.
 
 ===== Set property TagType. =====
 We need to render a <nowiki><table></nowiki> tag to apply the Boostrap Table.
- IWBSText1.TagType := 'table';
+ DbTable.TagType := 'table';
 
 ===== Set property ScriptInsideTag. =====
 When the Boostrap Table plugin is applied, the content of the <nowiki><table></nowiki> tag is replaced, so we need to put our sripts outside the tag.
- IWBSText1.ScriptInsideTag := False;
+ DbTable.ScriptInsideTag := False;
 
 ===== Set property Script. =====
-The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> param will be replaced with the options we want to set to the Boostrap Table plugin.
  $('#{%htmlname%}').bootstrapTable({%options%});
+This simple line will convert the <nowiki><table></nowiki> tag in a complete responsive grid.
+The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> param will be replaced with the options we want to set to the Boostrap Table plugin.
 
 ===== Configure the plugin and set the options param =====
 We can do this in the create event of the Form or in any other place you want.
@@ -66,10 +68,55 @@ begin
 end;
 </pre>
 
-===== Add a CustomRestEvent in property CustomRestEvents. =====
+===== Add a CustomRestEvent in property CustomRestEvents =====
 If you look at the previous code, you will see a <tt>{%dataurl%}</tt> param, we need to replace this param with an url where the table will request data on demand.<br>We will create a CustomRestEvent that will do this work.<br>If we set the eventname as the param name, the param will be automatically replaced with the url of the event when the page is rendered.
- EventName := 'dataurl';
-Then we go to 
+ DbTable.CustomRestEvents[0].EventName := 'dataurl';
+Then set the event DbTable.CustomRestEvents[0].OnRestEvent.
+In this event we return a json with the rows that the bootstrap table request.
+<pre>
+procedure TFBootstrapTable.DbTableCustomRestEvents0RestEvent(
+  aApplication: TIWApplication; aRequest: THttpRequest; aReply: THttpReply;
+  aParams: TStrings);
+var
+  data: string;
+  line: string;
+  bmrk: TBookmark;
+  r, i, f, t: integer;
+begin
+  // here we return the data in json format
+  // see format on: http://bootstrap-table.wenzhixin.net.cn/getting-started/#usage-via-javascript
+  f := StrToIntDef(aRequest.QueryFields.Values['offset'],0);
+  t := Min(f+StrToIntDef(aRequest.QueryFields.Values['limit'],10), ClientDataSet1.RecordCount);
+
+  ClientDataSet1.DisableControls;
+  bmrk := ClientDataSet1.Bookmark;
+  try
+    data := '';
+    for r := f+1 to t do begin
+      ClientDataSet1.RecNo := r;
+
+      line := '';
+      for i := 0 to ClientDataSet1.FieldCount-1 do begin
+        if i > 0 then
+          line := line+',';
+        if ClientDataSet1.Fields[i] is TNumericField then
+          line := line+'"field'+IntToStr(i)+'":'+FloatToStr(ClientDataSet1.Fields[i].AsFloat,fs)
+        else if (ClientDataSet1.Fields[i] is TStringField) or (ClientDataSet1.Fields[i] is TMemoField) then
+          line := line+'"field'+IntToStr(i)+'":"'+EscapeJsonString(ClientDataSet1.Fields[i].AsString)+'"'
+        else
+          line := line+'"field'+IntToStr(i)+'":""';
+
+      end;
+      if data <> '' then
+        data := data+',';
+      data := data+'{'+line+'}';
+    end;
+    aReply.WriteString('{"total": '+IntToStr(ClientDataSet1.RecordCount)+', "rows": ['+data+']}');
+  finally
+    ClientDataSet1.GotoBookmark(bmrk);
+    ClientDataSet1.EnableControls;
+  end;
+</pre>  
 
 === Recommended Plugins ===
 Here are some recommended plugins that can be successfully integrated with IWBF.
