@@ -121,7 +121,16 @@ begin
   end;
 </pre>  
 Again, the above is only an example, you can use your own functions to create the json for the result.<br>
-I also recommend to create a set of functions to create in your own projects, but that is out of the scope of this library.
+I also recommend to create a set of functions to create in your own projects, but that it is out of the scope of this framework.
+
+==== Add a CustomAsyncEvent in CustomAsyncEvents ====
+This is an example of how to bind to the events on the plugin.<br>
+We will bind to the onClickCell event http://bootstrap-table.wenzhixin.net.cn/documentation/#events <br><br>
+Set EventName to be the same as the jQuery name of the event.
+ EventName := 'click-cell.bs.table';
+Set EventParams to the list of params that the jQuery event pass to the attached function.
+ EventParams := 'elem, field, value, row';
+
 
 === Recommended Plugins ===
 Here are some recommended plugins that can be successfully integrated with IWBF.
