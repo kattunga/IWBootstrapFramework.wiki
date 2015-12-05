@@ -66,7 +66,7 @@ begin
 end;
 </pre>
 
-* Add a CustomRestEvent in property CustomRestEvents.
+===== Add a CustomRestEvent in property CustomRestEvents. =====
 If you look at the previous code, you will see a <tt>{%dataurl%}</tt> param, we need to replace this param with a http address where the table will request data on demand.<br>We will create a CustomRestEvent that will do this work.<br>If we set the eventname as the param name, the param will be automatically replaced when the page is rendered.
  EventName := 'dataurl';
 Then we go to 
