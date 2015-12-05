@@ -6,18 +6,25 @@ We are going to explain the use of one of them step by step.
 
 ==== How to use the Boostrap Table plugin in your proyect. ====
 
-* Put a TIWBSText control on your form.<br>We will use this control because it is the more adequate for a table.<br>We need to chose the control that better adapt to the plugin.<br>For example for the Select2 plugin we will use a TIWBSSelect.<br><br>
+===== Put a TIWBSText control on your form. =====
+We will use this control because it is the more adequate for a table.<br>
+We need to chose the control that better adapt to the plugin.<br>
+For example for the Select2 plugin we will use a TIWBSSelect.
 
-* Set property TagType.<br>We need to render a <nowiki><table></nowiki> tag to apply the Boostrap Table.<br>
+===== Set property TagType. =====
+We need to render a <nowiki><table></nowiki> tag to apply the Boostrap Table.
  IWBSText1.TagType := 'table';
 
-* Set property ScriptInsideTag.<br>When the Boostrap Table plugin is applied, the content of the <nowiki><table></nowiki> tag is replaced, so we need to put our sripts outside the tag.
+===== Set property ScriptInsideTag. =====
+When the Boostrap Table plugin is applied, the content of the <nowiki><table></nowiki> tag is replaced, so we need to put our sripts outside the tag.
  IWBSText1.ScriptInsideTag := False;
 
-* Set property Script.<br>The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> will be replaced with the options we want to set to the Boostrap Table plugin.
+===== Set property Script. ====
+The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> will be replaced with the options we want to set to the Boostrap Table plugin.
  $('#{%htmlname%}').bootstrapTable({%options%});
 
-* In delphi code configure the plugin and set the options param 
+===== In delphi code configure the plugin and set the options param ====
+Look at http://bootstrap-table.wenzhixin.net.cn/documentation/ to see available options. 
 <pre>
 procedure TFBootstrapTable.IWFormModuleBaseCreate(Sender: TObject);
 var
@@ -57,6 +64,11 @@ begin
   end;
 end;
 </pre>
+
+* Add a CustomRestEvent in property CustomRestEvents.
+If you look at the previous code, you will see a <tt>{%dataurl%}</tt> param, we need to replace this param with a http address where the table will request data on demand.<br>We will create a CustomRestEvent that will do this work.<br>If we set the eventname as the param name, the param will be automatically replaced when the page is rendered.
+ EventName := 'dataurl';
+Then we go to 
 
 === Recommended Plugins ===
 Here are some recommended plugins that can be successfully integrated with IWBF.
