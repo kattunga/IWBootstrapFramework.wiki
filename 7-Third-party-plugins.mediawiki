@@ -121,7 +121,7 @@ begin
   end;
 </pre>  
 Again, the above is only an example, you can use your own functions to create the json for the result.<br>
-I also recommend to create a set of functions to create in your own projects, but that it is out of the scope of this framework.
+I also recommend to create a set of functions to automatically create set of options and rest respose in your own projects, but that it is out of the scope of this framework.
 
 ===== Add a CustomAsyncEvent in CustomAsyncEvents =====
 This is an example of how to bind to the events on the plugin.<br>
