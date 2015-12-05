@@ -1,4 +1,4 @@
-=== Example of use ===
+=== Examples of use ===
 
 Third party plugins are very easy to include in your project.<br>
 There are several examples in main demo application.<br>
