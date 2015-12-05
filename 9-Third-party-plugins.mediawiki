@@ -17,6 +17,46 @@ We are going to explain the use of one of them step by step.
 * Set property Script.<br>The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> will be replaced with the options we want to set to the Boostrap Table plugin.
  $('#{%htmlname%}').bootstrapTable({%options%});
 
+* In delphi code set the options configure the plugin
+<pre>
+procedure TFBootstrapTable.IWFormModuleBaseCreate(Sender: TObject);
+var
+  j: integer;
+begin
+  // include third party grid https://github.com/wenzhixin/bootstrap-table
+  IWBSLayoutMgr1.AddLinkFile('//cdnjs.cloudflare.com/ajax/libs/bootstrap-table/1.9.1/bootstrap-table.min.css');
+  IWBSLayoutMgr1.AddLinkFile('//cdnjs.cloudflare.com/ajax/libs/bootstrap-table/1.9.1/bootstrap-table.min.js');
+  IWBSLayoutMgr1.AddLinkFile('//cdnjs.cloudflare.com/ajax/libs/bootstrap-table/1.9.1/extensions/mobile/bootstrap-table-mobile.js');
+
+  // configure grid options
+  columns := '[';
+  for j := 0 to ClientDataSet1.FieldCount-1 do begin
+    if j > 0 then
+      columns := columns+',';
+    columns := columns+'{"field":'+'"field'+IntToStr(j)+'","title":"'+ClientDataSet1.Fields[j].DisplayLabel+'"}';
+  end;
+  columns := columns+']';
+
+  options := TStringList.Create;
+  try
+    options.NameValueSeparator := ':';
+    options.Delimiter := ',';
+    options.QuoteChar := ' ';
+    options.StrictDelimiter := True;
+
+    options.Values['url'] := '"{%dataurl%}"';
+    options.Values['columns'] := columns;
+    options.Values['pagination'] := 'true';
+    options.Values['sidePagination'] := '"server"';
+    options.Values['mobileResponsive'] := 'true';
+    options.Values['paginationVAlign'] := '"top"';
+
+    DbTable.ScriptParams.Values['options'] := '{'+options.DelimitedText+'}';
+  finally
+    options.Free;
+  end;
+end;
+</pre>
 
 === Recommended Plugins ===
 Here are some recommended plugins that can be successfully integrated with IWBF.
