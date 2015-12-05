@@ -19,11 +19,11 @@ We need to render a <nowiki><table></nowiki> tag to apply the Boostrap Table.
 When the Boostrap Table plugin is applied, the content of the <nowiki><table></nowiki> tag is replaced, so we need to put our sripts outside the tag.
  IWBSText1.ScriptInsideTag := False;
 
-===== Set property Script. ====
+===== Set property Script. =====
 The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> will be replaced with the options we want to set to the Boostrap Table plugin.
  $('#{%htmlname%}').bootstrapTable({%options%});
 
-===== In delphi code configure the plugin and set the options param ====
+===== In delphi code configure the plugin and set the options param =====
 Look at http://bootstrap-table.wenzhixin.net.cn/documentation/ to see available options. 
 <pre>
 procedure TFBootstrapTable.IWFormModuleBaseCreate(Sender: TObject);
