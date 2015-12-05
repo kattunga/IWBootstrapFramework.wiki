@@ -24,7 +24,7 @@ The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered i
  $('#{%htmlname%}').bootstrapTable({%options%});
 
 ===== Configure the plugin and set the options param =====
-We can do this in the create event of the for or in any other place you want.
+We can do this in the create event of the Form or in any other place you want.
 Look at http://bootstrap-table.wenzhixin.net.cn/documentation/ to see available options. 
 <pre>
 procedure TFBootstrapTable.IWFormModuleBaseCreate(Sender: TObject);
