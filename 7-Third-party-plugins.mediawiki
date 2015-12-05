@@ -13,7 +13,7 @@ For example for the Select2 plugin we will use a TIWBSSelect.<br>
 We will name this control '''DbTable''' since this point.
 
 ===== Set property TagType. =====
-We need to render a <nowiki><table></nowiki> tag to apply the Boostrap Table.
+We need to render a <nowiki><table></nowiki> tag to apply the Boostrap Table plugin.
  DbTable.TagType := 'table';
 
 ===== Set property ScriptInsideTag. =====
