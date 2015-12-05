@@ -20,7 +20,7 @@ When the Boostrap Table plugin is applied, the content of the <nowiki><table></n
  IWBSText1.ScriptInsideTag := False;
 
 ===== Set property Script. =====
-The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> will be replaced with the options we want to set to the Boostrap Table plugin.
+The <tt>{%htmlname%}</tt> param will be automatically replaced by the rendered id of the component, the <tt>{%options%}</tt> param will be replaced with the options we want to set to the Boostrap Table plugin.
  $('#{%htmlname%}').bootstrapTable({%options%});
 
 ===== Configure the plugin and set the options param =====
