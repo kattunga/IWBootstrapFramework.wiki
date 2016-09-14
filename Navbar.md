@@ -3,7 +3,6 @@
 ## The long way
 
 We are going to explain how to reproduce a bootstrap navbar using our components to represent each navbar element.
-
 This gives you more flexibility that using a IWBSNavbar component.
 
 [[http://getbootstrap.com/components/#navbar]]
