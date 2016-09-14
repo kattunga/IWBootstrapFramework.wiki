@@ -6,7 +6,6 @@
 6. [[Dinamically create and destroy controls in ajax calls]]
 7. [[Third party plugins]]
 8. [[CGDevTools support]]
-9. [[Howto]]
-  1. one
-  2. two
+9. Howto
+  1. [[Navbar]]
 10. [[TODO]]
