@@ -4,3 +4,4 @@
 4. [[Components positioning]]
 5. [[Submit forms]]
 6. [[Dinamically create and destroy controls in ajax calls]]
+7. [[Third party plugins]]
