@@ -7,4 +7,6 @@
 7. [[Third party plugins]]
 8. [[CGDevTools support]]
 9. [[Howto]]
+  1. one
+  2. two
 10. [[TODO]]
