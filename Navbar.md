@@ -19,11 +19,6 @@ end
 
 
 
-1. Add a TIWBSRegion 
-  1. set BSRegionType := bsrtNavbar
-</pre>
-
-
 
 
 
