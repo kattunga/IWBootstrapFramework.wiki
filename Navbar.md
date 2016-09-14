@@ -1,5 +1,9 @@
 # How to make a Bootstrap Navbar
 
+# The long way
+
+We are going to explain how to reproduce a bootstrap navbar using our components.
+
 [[http://getbootstrap.com/components/#navbar]]
 
 This example is by code to be more clear, but of course you can do it with the gui.
