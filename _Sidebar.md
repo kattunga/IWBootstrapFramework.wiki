@@ -1,1 +1,1 @@
-* [[1 Instalation]]
+* [[Link de prueba]]
