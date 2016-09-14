@@ -9,18 +9,22 @@ var
   ...
 begin
 
+  // add a navbar
   Navbar := TIWBSRegion.Create(Self);
   Navbar.BSRegionType := bsrtNavbar;
   Navbar.BSNavbarOptions.Fixed := True;
 
+  // add a container inside the navbar
   NavbarContainer := TIWBSRegion.Create(Self);
   NavbarContainer.Parent := Navbar;
   Navbar.BSRegionType := bsrtContainerFluid;
 
+  // add a navbar header inside the container
   NavbarHeader := TIWBSRegion.Create(Self);
   NavbarHeader.Parent := NavbarContainer;
   NavbarHeader.BSRegionType := bsrtNavbarHeader;
 
+  // add a navbar collapse inside the container
   NavbarCollapse := TIWBSRegion.Create(Self);
   NavbarCollapse.Parent := NavbarContainer;
   NavbarCollapse.BSRegionType := bsrtNavbarCollapse;
