@@ -1,4 +1,6 @@
-# How to make a Navbar
+# How to make a Bootstrap Navbar
+
+[[http://getbootstrap.com/components/#navbar]]
 
 This example is by code to be more clear, but of course you can do it with the gui.
 
@@ -6,13 +8,22 @@ This example is by code to be more clear, but of course you can do it with the g
 var
   ...
 begin
+
   Navbar := TIWBSRegion.Create(Self);
   Navbar.BSRegionType := bsrtNavbar;
   Navbar.BSNavbarOptions.Fixed := True;
-  Navbar.BSNavbarOptions.Fluid := True;
+
+  NavbarContainer := TIWBSRegion.Create(Self);
+  NavbarContainer.Parent := Navbar;
+  Navbar.BSRegionType := bsrtContainerFluid;
 
   NavbarHeader := TIWBSRegion.Create(Self);
+  NavbarHeader.Parent := NavbarContainer;
   NavbarHeader.BSRegionType := bsrtNavbarHeader;
+
+  NavbarCollapse := TIWBSRegion.Create(Self);
+  NavbarCollapse.Parent := NavbarContainer;
+  NavbarCollapse.BSRegionType := bsrtNavbarCollapse;
 
 end
 ```
