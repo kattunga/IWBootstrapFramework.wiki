@@ -44,9 +44,7 @@ begin
   // add a collapse button inside the header
   NavbarHeaderCollapse := TIWBSButton.Create(Self);
   NavbarHeaderCollapse.Parent := NavbarHeader;
-  NavbarHeaderCollapse.Anchor := True;
-  NavbarHeaderCollapse.CSS := 'navbar-brand';
-  NavbarHeaderCollapse.Caption := 'your brand';
+  NavbarHeaderCollapse.DataTarget := NavbarCollapse;
 
 end
 ```
