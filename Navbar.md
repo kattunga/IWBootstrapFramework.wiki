@@ -2,7 +2,7 @@
 
 ## The long way
 
-We are going to explain how to reproduce a bootstrap navbar using our components.
+We are going to explain how to reproduce a bootstrap navbar using our components to represent each navbar element.
 
 [[http://getbootstrap.com/components/#navbar]]
 
@@ -32,6 +32,10 @@ begin
   NavbarCollapse := TIWBSRegion.Create(Self);
   NavbarCollapse.Parent := NavbarContainer;
   NavbarCollapse.BSRegionType := bsrtNavbarCollapse;
+
+  // add a navbar brand inside the header
+  NavbarHeaderBrand := TIWBSButton.Create(Self);
+  NavbarHeaderBrand.Parent := NavbarHeader;
 
 end
 ```
