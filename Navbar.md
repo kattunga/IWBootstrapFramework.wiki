@@ -1,6 +1,6 @@
 # How to make a Bootstrap Navbar
 
-# The long way
+## The long way
 
 We are going to explain how to reproduce a bootstrap navbar using our components.
 
