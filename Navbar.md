@@ -1,9 +1,6 @@
 # How to make a Bootstrap Navbar
 
-## The long way
-
 We are going to explain how to reproduce a bootstrap navbar using our components to represent each navbar element.
-This gives you more flexibility that using a IWBSNavbar component.
 
 [[http://getbootstrap.com/components/#navbar]]
 
@@ -15,24 +12,16 @@ var
 begin
 
   // add a navbar
-  Navbar := TIWBSRegion.Create(Self);
-  Navbar.BSRegionType := bsrtNavbar;
-  Navbar.BSNavbarOptions.Fixed := True;
-
-  // add a container inside the navbar
-  NavbarContainer := TIWBSRegion.Create(Self);
-  NavbarContainer.Parent := Navbar;
-  Navbar.BSRegionType := bsrtContainerFluid;
+  Navbar := TIWBSNavBar.Create(Self);
+  Navbar.BSFixed := True;
 
   // add a navbar header inside the container
-  NavbarHeader := TIWBSRegion.Create(Self);
-  NavbarHeader.Parent := NavbarContainer;
-  NavbarHeader.BSRegionType := bsrtNavbarHeader;
+  NavbarHeader := TIWBSNavBarHeader.Create(Self);
+  NavbarHeader.Parent := Navbar;
 
   // add a navbar collapse inside the container
-  NavbarCollapse := TIWBSRegion.Create(Self);
-  NavbarCollapse.Parent := NavbarContainer;
-  NavbarCollapse.BSRegionType := bsrtNavbarCollapse;
+  NavbarCollapse := TIWBSNavBarCollapse.Create(Self);
+  NavbarCollapse.Parent := Navbar;
 
   // add a navbar brand inside the header
   NavbarHeaderBrand := TIWBSButton.Create(Self);
@@ -44,8 +33,9 @@ begin
   // add a collapse button inside the header
   NavbarHeaderCollapse := TIWBSButton.Create(Self);
   NavbarHeaderCollapse.Parent := NavbarHeader;
-  NavbarHeaderBrand.CSS := 'navbar-toggle';
   NavbarHeaderCollapse.DataTarget := NavbarCollapse;
+
+  // add an unordered list to NavBarCollapse
 
 end
 ```
