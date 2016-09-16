@@ -2,6 +2,7 @@
 
 We are going to explain how to reproduce a bootstrap navbar using our components to represent each navbar element.
 
+[[http://www.w3schools.com/bootstrap/bootstrap_navbar.asp]]
 [[http://getbootstrap.com/components/#navbar]]
 
 This example is by code to be more clear, but of course you can do it with the gui.
