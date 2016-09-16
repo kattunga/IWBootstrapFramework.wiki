@@ -36,7 +36,20 @@ begin
   NavbarHeaderCollapse.Parent := NavbarHeader;
   NavbarHeaderCollapse.DataTarget := NavbarCollapse;
 
-  // add an unordered list to NavBarCollapse
+  // add an UnorderedList to NavBarCollapse
+  UnorderedList := TIWBSUnorderedList.Create(Self);
+  UnorderedList.Parent := NavbarCollapse;
+
+  // add some buttons to the UnorderedList
+  Option1 := TIWBSButton.Create(Self);
+  Option1.Parent := UnorderedList;
+  Option1.Anchor := true;
+  Option1.Caption := 'Option 1';
+
+  Option2 := TIWBSButton.Create(Self);
+  Option2.Parent := UnorderedList;
+  Option2.Anchor := true;
+  Option2.Caption := 'Option 2';
 
 end
 ```
