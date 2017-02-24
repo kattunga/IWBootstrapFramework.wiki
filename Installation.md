@@ -1,8 +1,8 @@
 ## Installation
 
-note: Where you read "XE5" replace for your version of Delphi
+Note: Where you read "XE5" replace for your version of Delphi
 
-### do in order:
+### Do in order:
 
 1. build IWBootsTrapXE5.dpk
 2. build and install dclIWBootsTrapXE5.dpk
