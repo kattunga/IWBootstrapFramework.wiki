@@ -5,7 +5,7 @@ Application deployed with this framework require:
 * bootstrap framework 3 (http://getbootstrap.com)
 * JQuery version 1.9.0 or higher (https://jquery.com)
 
-And optionally but very recomended:
+And optionally but very recommended:
 
 * Bootstrap Dynamic Tabs (https://github.com/kattunga/Bootstrap-Dynamic-Tabs)
 * Webshim (https://afarkas.github.io/webshim/demos)
